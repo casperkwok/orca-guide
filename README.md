@@ -93,6 +93,10 @@ orca worktree create \
 - 不包含任何私有 token、密钥或私有仓库链接。
 - 不保证所有 UI 按钮在未来的版本里位置不变；命令以 `--help` / `skills get` 为准。
 
+## License
+
+MIT。转载、引用、二次整理都可以，保留出处即可。
+
 ## 示例
 
 - [GitHub Actions：pnpm + Postgres smoke](examples/ci/github-actions-pnpm-postgres.yml)
